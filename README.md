@@ -1,6 +1,7 @@
 # ai-engineer-90-days
 
-hase 1 – AI and LLM Fundamentals
+Phase 1 – AI and LLM Fundamentals
+
 Days 1–15
 
 Understand AI from the basics and strengthen TypeScript foundations.
